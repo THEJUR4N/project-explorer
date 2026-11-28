@@ -1153,3 +1153,12 @@ html:has(body.portfolio-page),
 #intro-video {
   background: #000;
 }
+
+#portfolio-intro::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: solid #000;
+  border-width: 0 3px 3px 0;
+  pointer-events: none;
+}
