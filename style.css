@@ -1041,7 +1041,7 @@ kbd {
   }
 
   ::view-transition-new(root) {
-    animation: pagina-entrante 120ms ease-out 320ms both;
+    animation: pagina-entrante 320ms ease-out 320ms both;
     mix-blend-mode: normal;
   }
 
@@ -1057,8 +1057,15 @@ kbd {
   }
 
   @keyframes pagina-entrante {
-    from { opacity: 0; }
-    to   { opacity: 1; }
+    from {
+      transform: translateY(-64px);
+      opacity: 0;
+    }
+  
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
   }
 }
 
