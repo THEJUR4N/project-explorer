@@ -1080,3 +1080,60 @@ kbd {
     display: none;
   }
 }
+
+#portfolio-intro {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  flex: none;
+  background: #080b12;
+}
+
+#intro-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+#intro-control,
+#intro-skip {
+  position: absolute;
+  padding: 0.7rem 1.1rem;
+  border: 1px solid #38516a;
+  border-radius: 999px;
+  background: #080b12ed;
+  color: #edf5fc;
+  font: inherit;
+  cursor: pointer;
+}
+
+#intro-control {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#intro-skip {
+  right: 1rem;
+  bottom: 1rem;
+}
+
+#intro-control:hover,
+#intro-skip:hover {
+  border-color: #22d3ee;
+}
+
+#portfolio-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+#portfolio-intro[hidden],
+#portfolio-content[hidden],
+#intro-control[hidden],
+#intro-skip[hidden] {
+  display: none;
+}
