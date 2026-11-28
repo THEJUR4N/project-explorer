@@ -13,6 +13,19 @@
 </head>
 
 <body class="portfolio-page">
+  <section id="portfolio-intro" aria-label="Introducción al portafolio" hidden>
+  <video id="intro-video" preload="auto" muted playsinline aria-label="Intro de TH3 JUR4N">
+    <source src="assets/intro.mp4" type="video/mp4">
+  </video>
+
+  <button id="intro-control" type="button" hidden>
+    Reproducir intro
+  </button>
+
+  <button id="intro-skip" type="button">Saltar intro ↓</button>
+</section>
+
+<div id="portfolio-content">
   <header class="portfolio-header">
     <a class="portfolio-brand" href="./">
       THEJUR4N<span>.</span>
@@ -131,5 +144,6 @@
     <a href="./">← Volver al buscador</a>
     <span>THEJUR4N · Portafolio personal</span>
   </footer>
+  <script src="portfolio-intro.js"></script>
 </body>
 </html>
