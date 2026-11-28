@@ -8,11 +8,17 @@ const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
 function goToHeader() {
   content.hidden = false;
-  header.tabIndex = -1;
-  header.focus({ preventScroll: true });
-  header.scrollIntoView({
-    behavior: reducedMotion.matches ? "instant" : "smooth",
-    block: "start"
+
+  requestAnimationFrame(() => {
+    header.tabIndex = -1;
+    header.focus({ preventScroll: true });
+
+    const finDelVideo = window.scrollY + intro.getBoundingClientRect().bottom;
+
+    window.scrollTo({
+      top: finDelVideo,
+      behavior: reducedMotion.matches ? "instant" : "smooth"
+    });
   });
 }
 
