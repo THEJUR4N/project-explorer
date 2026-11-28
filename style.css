@@ -1147,3 +1147,9 @@ kbd {
 #intro-skip[hidden] {
   display: none;
 }
+
+html:has(body.portfolio-page),
+#portfolio-intro,
+#intro-video {
+  background: #000;
+}
