@@ -1025,3 +1025,51 @@ kbd {
     margin-top: 24px;
   }
 }
+
+@view-transition {
+  navigation: auto;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition {
+    background: var(--background);
+  }
+
+  ::view-transition-old(root) {
+    animation: pagina-saliente 320ms ease-in both;
+    mix-blend-mode: normal;
+  }
+
+  ::view-transition-new(root) {
+    animation: pagina-entrante 120ms ease-out 320ms both;
+    mix-blend-mode: normal;
+  }
+
+  @keyframes pagina-saliente {
+    from {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    to {
+      transform: translateY(-64px);
+      opacity: 0;
+    }
+  }
+
+  @keyframes pagina-entrante {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none;
+  }
+
+  ::view-transition-old(root) {
+    display: none;
+  }
+}
