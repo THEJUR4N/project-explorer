@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'self'; script-src 'self'; style-src 'self'; media-src 'self'; connect-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="THEJUR4N Search: buscador personal y acceso a mi portafolio.">
+  <title>THE JUR4N Search</title>
+
+  <link rel="stylesheet" href="style.css?v=13">
+  <script src="search-placeholder.js?v=1" defer></script>
+</head>
+
+<body class="home-page">
+  <main class="home-main">
+    <section class="home-content" aria-labelledby="brand-title">
+
+      <h1 id="brand-title" class="brand-title">
+        THE JUR4N<span>.</span>
+      </h1>
+
+      <form
+        id="search-form"
+        class="search-form"
+        action="results.html"
+        method="GET"
+        role="search"
+      >
+        <label class="sr-only" for="search-input">
+          Escribe tu búsqueda
+        </label>
+
+        <span class="search-icon" aria-hidden="true">⌕</span>
+
+        <input
+          id="search-input"
+          name="q"
+          type="search"
+          placeholder="Intenta con «contacto»"
+          autocomplete="off"
+          spellcheck="false"
+          required
+        >
+
+        <button
+          class="submit-search"
+          type="submit"
+          aria-label="Buscar"
+        >
+          <span aria-hidden="true">↵</span>
+        </button>
+      </form>
+
+    </section>
+  </main>
+</body>
+</html>
